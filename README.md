@@ -1,1 +1,1 @@
-This documents is regarding to my third year internship at Ximedes in Haarlem, The Netherlands.
+This documents is regarding to my third year internship at Ximedes in Haarlem, The Netherlands. The objective of the project it was to monitor the PecundaBox (IOT devices) behaviour based on the available logging data and indentify deviations using descreptive analysis. The tools used in this work were Elasticsearch, Logstash and Kibana.
